@@ -1,0 +1,6 @@
+Pregunta 1
+Identificar los errores:
+- La variable isPremium sería mejor manejarlo como booleano, ya que como String es mala práctica.
+
+Pregunta 2
+- Falta el 'use client' en la linea 1 y al momento de hacer el map sobre products cuando es null, muestra un error porque el map solo se ejecuta sobre arreglos.
