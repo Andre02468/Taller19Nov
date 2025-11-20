@@ -4,3 +4,6 @@ Identificar los errores:
 
 Pregunta 2
 - Falta el 'use client' en la linea 1 y al momento de hacer el map sobre products cuando es null, muestra un error porque el map solo se ejecuta sobre arreglos.
+
+Pregunta 3
+- Falta el 'use client' en la linea 1, falta el método get al fetch y si hay un error en el fetch, el componente no se renderiza y guardaría el error en la variable res.
