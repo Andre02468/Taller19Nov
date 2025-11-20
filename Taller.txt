@@ -7,3 +7,12 @@ Pregunta 2
 
 Pregunta 3
 - Falta el 'use client' en la linea 1, falta el método get al fetch y si hay un error en el fetch, el componente no se renderiza y guardaría el error en la variable res.
+
+Segunda sección
+1. Para que el componente se renderice en la parte del cliente.
+2. Su función es cargar componentes hijos y reutilizarse en esa misma ruta.
+3. Se usa una carpeta con los corchetes y alli adentro se crea un archivo page.tsx donde se llama al parámetro.
+4. Se suelen usar useForm, zod o register 
+5. Se encarga de colocarle reglas a cada uno de los campos que tenga el formulario y es útil para que se puedan hacer validaciones de formularios con las reglas anteriores que se definieron
+6. principalmente se usa el middlware
+7. Un HOC es una función que se encarga tomar un componente y convertirlo en otro componente con otras funcionalidades nuevas
